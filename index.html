@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vittal's Adventures - Lake Malawi & More</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        /* Basic reset and body */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f8f5f2;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #2F4F4F;
+            /* Dark slate */
+            padding: 1rem;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Headings */
+        h1,
+        h2,
+        h3 {
+            font-family: 'Montserrat', sans-serif;
+            color: #2F4F4F;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 2rem 0 1rem;
+            font-size: 3.5rem;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 3rem 0 1.5rem;
+            font-size: 2.8rem;
+        }
+
+        /* Intro & image */
+        .intro {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .intro img {
+            max-width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+            margin: 1.5rem 0;
+        }
+
+        /* Lakeside Section */
+        .lakeside {
+            background-color: #e0f7fa;
+            /* Light lake blue */
+            padding: 3rem 0;
+            margin: 2rem 0;
+            border-radius: 12px;
+        }
+
+        .lakeside p {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            font-size: 1.3rem;
+        }
+
+        /* Gallery Grid */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            padding: 0 20px;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.04);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 240px;
+            object-fit: cover;
+        }
+
+        .gallery-item p {
+            padding: 15px;
+            text-align: center;
+            font-size: 1.1rem;
+            margin: 0;
+            color: #444;
+        }
+
+        /* Button */
+        .btn {
+            display: block;
+            width: fit-content;
+            margin: 2rem auto;
+            background-color: #00695c;
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: #004d40;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2F4F4F;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        /* Mobile adjustments */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 2.2rem;
+            }
+
+            nav a {
+                margin: 0 10px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#intro">Home</a>
+        <a href="#adventures">Adventures</a>
+        <a href="#lakeside">Lakeside Hotel</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Intro Section -->
+        <section id="intro" class="intro">
+            <h1>Hello, I'm Vittal!</h1>
+            <p>Welcome to my very first website made with code.</p>
+            <img src="https://via.placeholder.com/600x400?text=Me+and+Friends+Exploring"
+                alt="Photo of me and friends exploring places">
+        </section>
+
+        <!-- Exploring with Friends Section -->
+        <section id="adventures">
+            <h2>Exploring with Friends</h2>
+            <div class="intro">
+                <p>Exploring Malawi's hidden gems with my crew</p>
+                <p>From Lilongwe streets to epic views — every trip is better together.</p>
+            </div>
+        </section>
+
+        <!-- Lakeside Hotel & Lake Malawi Section -->
+        <section id="lakeside" class="lakeside">
+            <h2>Memories at Lakeside Hotel, Lake Malawi</h2>
+            <p>We had an incredible time relaxing at Lakeside Hotel in Senga Bay — pool dips, beach walks, and stunning
+                lake views with friends.</p>
+
+            <div class="gallery">
+                <!-- Photo 1: Pool with lake view -->
+                <div class="gallery-item">
+                    <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/14/6f/35/bc/lake-side-hotel.jpg?w=900&h=500&s=1"
+                        alt="Lakeside Hotel pool overlooking Lake Malawi">
+                    <p>Pool time with the lake right there!</p>
+                </div>
+
+                <!-- Photo 2: Beachside loungers -->
+                <div class="gallery-item">
+                    <img src="https://images.trvl-media.com/lodging/31000000/30060000/30054700/30054628/1438bfd9.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill"
+                        alt="Beach area at Lakeside Hotel">
+                    <p>Chilling under the thatched umbrellas by the beach</p>
+                </div>
+
+                <!-- Photo 3: Grounds and lake -->
+                <div class="gallery-item">
+                    <img src="https://images.trvl-media.com/lodging/31000000/30060000/30054700/30054628/6ca9c326.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill"
+                        alt="Hotel grounds facing Lake Malawi">
+                    <p>Beautiful open space with lake horizon</p>
+                </div>
+
+                <!-- Photo 4: Terrace view -->
+                <div class="gallery-item">
+                    <img src="https://images.trvl-media.com/lodging/31000000/30060000/30054700/30054628/adb962b9.jpg?impolicy=resizecrop&rw=575&rh=575&ra=fill"
+                        alt="Lakeside Hotel terrace and pool">
+                    <p>Relaxing terrace overlooking the calm waters</p>
+                </div>
+
+                <!-- Bonus Lake Malawi scenic -->
+                <div class="gallery-item">
+                    <img src="https://www.palacetravel.com/wp-content/uploads/2012/10/Visit-Lake-Malawi.jpg"
+                        alt="Scenic beach on Lake Malawi">
+                    <p>Pure Lake Malawi beauty — endless blue!</p>
+                </div>
+            </div>
+
+            <a href="#intro" class="btn">Back to Top</a>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Vittal's Adventures. Made with code in Lilongwe.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
+<section id="about-us" class="section about-us">
+    <h2>About Us – Four Friends from Hyderabad</h2>
+    <p>Hey there! We're a Squad of friends from the bustling city of Hyderabad, India, who somehow ended up working
+        together at CP Feeds here in Malawi. What started as a regular job posting turned into an incredible adventure
+        in the Warm Heart of Africa!</p>
+
+    <p>While our days are filled with work and routines, we love escaping on weekends to explore this beautiful country.
+        One of our most memorable trips was heading to the stunning <strong>Lake Malawi</strong> – the third-largest
+        lake in Africa and honestly one of the most peaceful places we've ever seen.</p>
+
+    <p>We spent one magical night at the <strong>Lakeside Hotel</strong> in Senga Bay. The hotel is right on the shore,
+        with an amazing pool that blends into the lake views, shady spots under thatched umbrellas, and a laid-back vibe
+        that made us forget about everything back home. We relaxed by the water, swam, and soaked in the endless blue
+        horizon.</p>
+
+    <p>The highlight? The food! The restaurant served up some seriously delicious <strong>seafood</strong> – fresh
+        chambo (the famous Lake Malawi tilapia) grilled over charcoal, served with nsima and veggies. We also tried
+        other local flavors mixed with a touch of Indian spice influence (they even have tasty Indian options on the
+        menu). Everything tasted so fresh and flavorful – we couldn't stop eating!</p>
+
+    <p>Of course, we captured tons of pictures and videos – from sunrise over the lake to silly moments by the pool,
+        beach walks, and sunset laughs. Those memories (and the hundreds of photos) keep us smiling even on busy
+        workdays.</p>
+
+    <p>We're just three guys from Hyderabad chasing new experiences, good food, and great company. If you're ever near
+        Lake Malawi, you have to stop by Lakeside – and if you see us snapping more pics, come say hi!</p>
+
+    <p>Follow our adventures – more stories (and probably more food pics) coming soon! 🌊🍴🇲🇼</p>
+</section>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Vittal's adventures in Malawi – road trip from Lilongwe to Salima, Lake Malawi, Lakeside Hotel with friends from Hyderabad at CP Feeds.">
+    <meta property="og:title" content="Vittal's Adventures in Malawi">
+    <meta property="og:description"
+        content="From Hyderabad to Lake Malawi – road trip, villages, scenery, and memories.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200">
+
+    <title>Vittal's Adventures – Road to Lake Malawi</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Feather Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+    <!-- Favicon (add your own files later) -->
+    <link rel="icon" href="https://via.placeholder.com/32?text=V" type="image/x-icon">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #f9f7f4;
+            color: #2c2c2c;
+            line-height: 1.7;
+        }
+
+        nav {
+            background: #1a3c34;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 1rem;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 5%;
+        }
+
+        .hero {
+            height: 90vh;
+            background: linear-gradient(rgba(26, 60, 52, 0.6), rgba(26, 60, 52, 0.4)), url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1350') center/cover no-repeat fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(3rem, 8vw, 5rem);
+            text-shadow: 0 4px 12px rgba(0, 0, 0, 0.7);
+        }
+
+        .hero p {
+            font-size: clamp(1.4rem, 4vw, 1.8rem);
+            margin: 1rem 0 2rem;
+        }
+
+        .btn {
+            background: #8B4513;
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            display: inline-block;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #A0522D;
+            transform: translateY(-3px);
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(2.2rem, 6vw, 3.5rem);
+            text-align: center;
+            color: #1a3c34;
+            margin-bottom: 2rem;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #556B2F;
+            margin: 12px auto;
+        }
+
+        .intro {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+            transition: 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(0, 105, 92, 0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .gallery-item p {
+            padding: 1rem;
+            text-align: center;
+            font-size: 1.1rem;
+            color: #555;
+            margin: 0;
+        }
+
+        .route-desc {
+            max-width: 900px;
+            margin: 0 auto 3rem;
+            font-size: 1.2rem;
+            text-align: center;
+        }
+
+        .social-icons {
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .social-icons a {
+            color: #1a3c34;
+            margin: 0 1.5rem;
+            font-size: 2.2rem;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #00695c;
+            transform: scale(1.1);
+        }
+
+        footer {
+            background: #1a3c34;
+            color: #e0f7fa;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        form {
+            max-width: 600px;
+            margin: 2rem auto;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        @media (max-width:768px) {
+            .section {
+                padding: 60px 5%;
+            }
+
+            nav a {
+                margin: 0 0.8rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="#hero">Home</a>
+        <a href="#route">Road Trip</a>
+        <a href="#lakeside">Lakeside Hotel</a>
+        <a href="#about-us">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Vittal's Adventures</h1>
+            <p>Road from Lilongwe to Lake Malawi – villages, scenery & memories</p>
+            <a href="#route" class="btn">See the Journey</a>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- New: Road Trip Section with Route & Visible Photos -->
+        <section id="route" class="section">
+            <h2>The Road Trip: Lilongwe to Salima</h2>
+            <div class="route-desc">
+                <p>The drive from Lilongwe to Salima is about 100 km on the M5 road, taking 1.5–2 hours. It's a scenic
+                    route through rural Central Malawi – starting in the city, passing small trading posts, then rolling
+                    green hills, maize fields, and traditional villages with mud/brick houses and thatched roofs. Key
+                    spots include areas near Lumbadzi, Kauma, and Mvera – you see kids waving, people on bicycles,
+                    roadside markets, and distant Dowa Mountains views. The landscape changes from urban to peaceful
+                    countryside, with beautiful valleys and open skies. It's a perfect intro to Malawi's warm heart!</p>
+            </div>
+            <div class="gallery">
+                <!-- Visible public photos of route scenery/villages -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581092160607-8a1e3d30e8a9?w=1200"
+                        alt="Rural Malawi road with green hills and villages">
+                    <p>Rural road surrounded by lush green hills and small villages</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=1200"
+                        alt="Malawi countryside landscape with maize fields">
+                    <p>Maize fields and open countryside along the way</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200"
+                        alt="Scenic drive through Malawi hills">
+                    <p>Panoramic views of rolling hills on the Lilongwe-Salima route</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1200"
+                        alt="Traditional Malawi village houses">
+                    <p>Typical village with mud houses and thatched roofs en route</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1200"
+                        alt="African road trip scenery">
+                    <p>Classic Malawi road trip – open roads and distant mountains</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lakeside Gallery (placeholders – replace src with yours later) -->
+        <section id="lakeside" class="section" style="background:#e0f7fa;">
+            <h2>Memories at Lakeside Hotel</h2>
+            <p>One night of relaxation, fresh chambo seafood, and lake views.</p>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200"
+                        alt="Lake Malawi beach view">
+                    <p>Calm Lake Malawi waters</p>
+                </div>
+                <!-- Add your own here when ready -->
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=1200"
+                        alt="Pool by the lake">
+                    <p>Pool blending into the lake</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us -->
+        <section id="about-us" class="section">
+            <h2>About Us – Three Friends from Hyderabad</h2>
+            <div class="intro">
+                <p>We're three friends from Hyderabad, India, working at CP Feeds in Malawi. Weekends mean adventures
+                    like our Lake Malawi trip – road from Lilongwe to Salima, staying at Lakeside Hotel, enjoying
+                    seafood, and capturing every moment!</p>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section" style="background:#f0f8ff;">
+            <h2>Get in Touch</h2>
+            <form action="https://formspree.io/f/YOUR_FORM_ID_HERE" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <div class="social-icons">
+            <a href="https://instagram.com/yourusername" target="_blank"><i data-feather="instagram"></i></a>
+            <a href="https://linkedin.com/in/yourprofile" target="_blank"><i data-feather="linkedin"></i></a>
+        </div>
+        <p>© 2026 Vittal & Friends – Exploring Malawi</p>
+    </footer>
+
+    <script>
+        feather.replace();
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector(a.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Vittal's adventures in Malawi – road trip from Lilongwe to Salima, Lake Malawi with friends from Hyderabad at CP Feeds.">
+    <title>Vittal's Adventures – Lake Malawi & More</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #f9f7f4;
+            color: #2c2c2c;
+            line-height: 1.7;
+        }
+
+        nav {
+            background: #1a3c34;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 1rem;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 5%;
+        }
+
+        .hero {
+            height: 100vh;
+            min-height: 700px;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.4)),
+                url('friends-road-selfie.jpg') center/cover no-repeat fixed;
+            /* <-- Your photo here (local file) */
+            /* OR use online URL: url('https://i.ibb.co/your-id/friends-road-selfie.jpg') */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.3);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+            padding: 2rem;
+        }
+
+        .hero h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(3.5rem, 8vw, 5.5rem);
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.8);
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            margin-bottom: 2rem;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.7);
+        }
+
+        .btn {
+            background: #8B4513;
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #A0522D;
+            transform: translateY(-3px);
+        }
+
+        .section {
+            padding: 80px 0;
+        }
+
+        h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3rem;
+            text-align: center;
+            color: #1a3c34;
+            margin-bottom: 2rem;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: #556B2F;
+            margin: 12px auto;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .gallery-item {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+            transition: 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .gallery-item p {
+            padding: 1rem;
+            text-align: center;
+            font-size: 1.1rem;
+            color: #555;
+            margin: 0;
+        }
+
+        .route-desc {
+            max-width: 900px;
+            margin: 0 auto 3rem;
+            font-size: 1.2rem;
+            text-align: center;
+        }
+
+        .social-icons {
+            text-align: center;
+            margin: 2rem 0;
+        }
+
+        .social-icons a {
+            color: #1a3c34;
+            margin: 0 1.5rem;
+            font-size: 2.2rem;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            color: #00695c;
+            transform: scale(1.1);
+        }
+
+        footer {
+            background: #1a3c34;
+            color: #e0f7fa;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        form {
+            max-width: 600px;
+            margin: 2rem auto;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+
+        @media (max-width:768px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .section {
+                padding: 60px 5%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="#hero">Home</a>
+        <a href="#route">Road Trip</a>
+        <a href="#lakeside">Lakeside Hotel</a>
+        <a href="#about-us">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Hero with YOUR photo as background + text overlay -->
+    <header id="hero" class="hero">
+        <div class="hero-content">
+            <h1>Hello, I'm Vittal!</h1>
+            <p>With my friends from Hyderabad – exploring Malawi's roads, villages, and Lake Malawi</p>
+            <a href="#route" class="btn">See Our Journey</a>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- Road Trip Section -->
+        <section id="route" class="section">
+            <h2>The Road Trip: Lilongwe to Salima</h2>
+            <div class="route-desc">
+                <p>The ~100 km drive on the M5 takes 1.5–2 hours. It starts in Lilongwe's busy streets, passes small
+                    trading centers like Lumbadzi and Kauma, then opens into beautiful rural countryside: maize fields,
+                    rolling green hills, traditional villages with mud-brick houses and thatched roofs, people on
+                    bicycles, roadside markets, and distant views of the Dowa Mountains. It's a peaceful, scenic route
+                    full of Malawi's everyday charm.</p>
+            </div>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1581092160607-8a1e3d30e8a9?w=1200"
+                        alt="Rural Malawi road with green hills">
+                    <p>Rural road with lush green hills and villages</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200"
+                        alt="Malawi countryside drive">
+                    <p>Scenic countryside along the route</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://thumbs.dreamstime.com/b/rural-landscape-malawi-scenic-road-near-mzuzu-59315929.jpg"
+                        alt="Malawi rolling hills landscape">
+                    <p>Rolling hills and open fields en route</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://lp-cms-production.imgix.net/2023-04/GettyImages-735999721.jpeg?w=1200"
+                        alt="Malawi green valley road">
+                    <p>Green valleys and mountain views</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Lakeside Section (add your photos here later) -->
+        <section id="lakeside" class="section" style="background:#e0f7fa;">
+            <h2>Memories at Lakeside Hotel</h2>
+            <p>Relaxing by the lake, fresh seafood, and great company.</p>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200"
+                        alt="Lake Malawi beach">
+                    <p>Stunning Lake Malawi views</p>
+                </div>
+                <!-- Add your own Lakeside photos here -->
+            </div>
+        </section>
+
+        <!-- About Us -->
+        <section id="about-us" class="section">
+            <h2>About Us</h2>
+            <div class="intro">
+                <p>Three friends from Hyderabad, working at CP Feeds in Malawi. We love weekend escapes like our road
+                    trip to Lake Malawi!</p>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section" style="background:#f0f8ff;">
+            <h2>Get in Touch</h2>
+            <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send</button>
+            </form>
+        </section>
+    </div>
+
+    <footer>
+        <div class="social-icons">
+            <a href="https://instagram.com/yourusername" target="_blank"><i data-feather="instagram"></i></a>
+            <a href="https://linkedin.com/in/yourprofile" target="_blank"><i data-feather="linkedin"></i></a>
+        </div>
+        <p>© 2026 Vittal & Friends – Malawi Adventures</p>
+    </footer>
+
+    <script>
+        feather.replace();
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                e.preventDefault();
+                document.querySelector(a.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+
+</html>
